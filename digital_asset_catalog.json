@@ -2686,5 +2686,29 @@
         "error": "{\"success\":false,\"message\":\"One or more file URLs do not point to an uploaded file. Finish each upload with POST /v2/files/complete and attach the file_url it returns.\"}"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-28T15:38:15.909556",
+    "topic": "Automated DNI (Do Not Index) and robots.txt compliance checker for Python web scrapers",
+    "product_title": "ScrapeGuard: DNI & Robots.txt Validator",
+    "asset_type": "SOFTWARE_TOOL",
+    "price_usd": 19,
+    "files_manifest": [
+      {
+        "filename": "scrape_guard.py",
+        "length": 5968
+      },
+      {
+        "filename": "README.md",
+        "length": 4060
+      }
+    ],
+    "storefronts": {
+      "gumroad": {
+        "platform": "Gumroad",
+        "status": "failed",
+        "error": "{\"success\":false,\"message\":\"One or more file URLs do not point to an uploaded file. Finish each upload with POST /v2/files/complete and attach the file_url it returns.\"}"
+      }
+    }
   }
 ]
